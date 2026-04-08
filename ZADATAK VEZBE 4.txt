@@ -1,0 +1,10 @@
+ZADATAK VEZBE 4
+
+VALIDNE-
+kvE1 - [0,1500] za sve porudzbine koje ne prelaze 1500 dinara (predstavnik - 750 izlaz 195)
+kvE2 - [1500,5000] za sve prudzbine koje su u opsegu od 1500 i 5000 dinara (predstavnik - 1750)
+kvE3 - [5000...] za sve porudzbine koje su preko 5000 dinara (predstavnik - 5001)
+
+NEVALIDNE-
+knE1 - unos slova umesto brojeva (npr. abcd...)
+knE2 - unos brojeva je negativan (npr. -300,-2355...)
